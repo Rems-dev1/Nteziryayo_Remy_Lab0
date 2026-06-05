@@ -1,0 +1,3 @@
+This notebook demonstrates core data science skills using Python libraries like NumPy, Pandas, Matplotlib, and Seaborn. It covers fundamental NumPy array operations and Pandas data analysis techniques. Visualizations are created to explore data distributions, relationships, and advanced dashboards. The final section integrates these skills to analyze synthetic e-commerce customer data, providing insights and recommendations.
+
+GitHub link for exercise_2 :https://github.com/Rems-dev1/ai-course-lab0
